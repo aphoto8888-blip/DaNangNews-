@@ -1,0 +1,6 @@
+{
+  "name": "Báo Đà Nẵng Ngày Mới",
+  "description": "Trang thông tin điện tử tổng hợp tin tức thời sự, kinh tế, du lịch, đời sống và xu hướng mạng xã hội tại Đà Nẵng.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
